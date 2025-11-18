@@ -1,0 +1,63 @@
+What's  the benifit??
+=>  This helps in pre booking of the movie
+
+==>User can book movie anytime, anywhere online
+==>User an book movies at any instance of a time depending on the availability.
+==>User can list/view the movies & their show timing
+==>Cinema owner can inform the users about the new release and discounts& can get feedback/reviews as well
+==>Payment can be easily done without any issue
+==>We Can preplan the schedule
+
+
+*Features=>
+1.Authentication and Authorization
+2.Root admin which willl be registered in the db (no api end point)
+3.Other System admins can be registered in the app withroot admins approval
+4.Client can register to the system but will require approval from Admins.(Clients are theatre owner)
+5.Customer(normal users) can directly register to the app
+6.Login api will be working on token bassed Authentication
+
+*List movies and hall
+1.we'll setup movie theatre resource
+2.Creation of a new theatre,ability to update an existing one, fetch all the theatre, filter hastheatre bassed on pin/city &delete a theatre(CRUD)
+
+*movies
+1.Add and remove movie from theatre
+2.List all the theatre in which a movie is running
+3.Search for a movie
+4.All movies from a theatre5.Details About movie
+
+*booking
+1.Setup data model for booking and transaction
+2.Authenticated users can book movie
+3.Ability to cancel booking
+4.Ability to make Payment
+5.List all your bookings->upcoming/past
+ 
+
+ **Actor Profile
+ 1.SysAdmin->a.Administrator of the whole system
+             b.Super User Access
+             c.CRUD operation on all resource
+             d.CRUD operation on Client
+ 2.Clients->a.These are the owner of amovie hall one client can be owner of multiple halls.
+            b. CRUD OPERATION ONLY ON THE THEATRE OWNED BY THEM
+ 3.Registered Users->a.Our main end users/customers visiting the app and have deletes registered into the system.
+                     b.Browse movie and theatre
+                     c.Book / Cancel a booking      
+                     d.List All bookings
+                     e.Drop Ratings and reviews for movies and theatre
+ 4.Unregistered Users-> a.There are those users who are visiting the app but are not registered in the system.
+                        b.Browse movie & theatre
+
+
+
+ ------------------   REST API FOR MOVIES ----------------------------
+
+Create a movie-> (POST)/mba/api/v1/movies
+List All Movie -> (GET)/mba/api/v1/movies
+Get a particular Movie->(GET)/mba/api/v1/movies/:id
+Get a movie bassed on name->(GET)/mba/api/v1/movies?name=harry
+Delete the movie->(DELETE)/mba/api/v1/movies/:id
+Update the movie->(PUT)/mba/api/v1/movies/:id
+                            
